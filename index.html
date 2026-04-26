@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vdey</title>
+<style>
+body {margin:0;background:#000;color:#fff;text-align:center;font-family:Arial}
+.container {max-width:800px;margin:auto;padding:20px}
+.video-wrapper {position:relative;cursor:pointer}
+.video-wrapper iframe {width:100%;height:450px;border-radius:10px}
+.overlay {position:absolute;inset:0}
+.ads {margin-top:20px}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>🔥 Video Viral Hari Ini 🔥</h2>
+
+  <div class="video-wrapper" onclick="handleClick()">
+    <iframe id="vid"
+      src="https://www.youtube.com/embed/VIDEO_ID?enablejsapi=1"
+      allowfullscreen></iframe>
+    <div class="overlay"></div>
+  </div>
+
+  <!-- Banner Adsterra -->
+  <div class="ads">
+    <script>
+      atOptions = {
+        key: 'YOUR_ADSTERRA_KEY',
+        format: 'iframe',
+        height: 250,
+        width: 300,
+        params: {}
+      };
+    </script>
+    <script src="//www.topcreativeformat.com/YOUR_ADSTERRA_KEY/invoke.js"></script>
+  </div>
+</div>
+
+<script>
+let clicked = false;
+
+function handleClick() {
+  if (!clicked) {
+    window.open("https://violentlinedexploit.com/h0iiu8bj?key=ae3fce94d77237aa430e3900c5355731", "_blank");
+    clicked = true;
+  }
+  // autoplay setelah klik pertama
+  const iframe = document.getElementById("vid");
+  if (!iframe.src.includes("autoplay=1")) {
+    iframe.src += "&autoplay=1";
+  }
+}
+</script>
+
+</body>
+</html>
